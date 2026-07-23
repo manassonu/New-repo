@@ -1,0 +1,13 @@
+The error message means your local branch manas and the remote branch origin/manas have diverged — both have commits that the other doesn’t. Git is refusing to auto‑merge until you tell it how to reconcile the differences.
+
+🔎 Why This Happens
+You created commits locally.
+
+The remote branch also has commits that aren’t in your local branch.
+
+When you run git pull, Git tries to combine them but doesn’t know whether you prefer a merge, rebase, or fast‑forward only strategy.
+
+🛠️ Fix Options
+1. Merge (default, keeps both histories)
+bash
+git pull origin manas --no-rebase
